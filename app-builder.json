@@ -1,6 +1,7 @@
 {
   "app_name": "jellyjar",
-  "package_name": "template_app",
+  "package_name": "jellyjar",
+  "bin_name": "jellyjar",
   "version": "0.2.1",
   "description": "Template Application for CardputerZero",
 
